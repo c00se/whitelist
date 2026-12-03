@@ -333,3 +333,27 @@ akamaihd.net
 googleusercontent.com
 firebaseapp.com
 firebaseio.com
+
+# --- Found 2026-12-03: blocked via shared CDN IPs by the UniFi domain blocklist (E-03b) ---
+# Plex: analytics.plex.tv (blocklisted) shares Cloudflare IPs with these
+plex.tv
+plex.direct
+clients.plex.tv
+app.plex.tv
+images.plex.tv
+metadata.provider.plex.tv
+discover.provider.plex.tv
+vod.provider.plex.tv
+epg.provider.plex.tv
+# iCloud on the iPhone
+icloud.com
+gateway.icloud.com
+apple-dns.net
+gateway.fe2.apple-dns.net
+contacts.fe2.apple-dns.net
+# Google Play
+play.googleapis.com
+android.googleapis.com
+# 7plus CDN on Fastly (shared IP 151.101.1.91)
+7vodcloud.io
+n.sni.global.fastly.net
