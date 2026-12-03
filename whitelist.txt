@@ -357,3 +357,11 @@ android.googleapis.com
 # 7plus CDN on Fastly (shared IP 151.101.1.91)
 7vodcloud.io
 n.sni.global.fastly.net
+# Blocked names that share IPs with real sites: blocking them by IP blocks the site (2026-12-03).
+# Listed here so the combined blocklist build drops them. Removed from c00se/blocklist list-hostnames-2.txt too.
+# LinkedIn ads/analytics on www.linkedin.com Cloudflare IPs (104.18.41.41, 172.64.146.215)
+ads.linkedin.com
+px.ads.linkedin.com
+analytics.pointdrive.linkedin.com
+# Ad network on GitHub Pages IPs (185.199.108-111.153): blocked every GitHub Pages site, e.g. adblock.turtlecute.org
+watchingthat.com
