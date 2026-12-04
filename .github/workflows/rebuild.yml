@@ -1,0 +1,22 @@
+name: rebuild
+
+# On each change to whitelist.txt, starts the c00se/blocklist build, which publishes whitelist.txt
+# and the block lists to the public c00se/unifi-lists (Q6.1 B, 2026-12-04). Skips without the UNIFI_LISTS_TOKEN secret.
+on:
+  push:
+    branches: [main]
+    paths: [whitelist.txt]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start the blocklist build
+        env:
+          GH_TOKEN: ${{ secrets.UNIFI_LISTS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "No UNIFI_LISTS_TOKEN: skipped"; exit 0; fi
+          gh api -X POST repos/c00se/blocklist/actions/workflows/build.yml/dispatches -f ref=main

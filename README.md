@@ -6,6 +6,7 @@ Hostnames the UniFi gateway always allows, even if [c00se/blocklist](https://git
 |---|---|
 | UniFi list | `DOM-WHITELIST` (Domain, Dynamic, synced every 24 h) |
 | URL UniFi syncs | https://raw.githubusercontent.com/c00se/whitelist/refs/heads/main/whitelist.txt |
+| URL after the move (Q6.1 B) | https://raw.githubusercontent.com/c00se/unifi-lists/refs/heads/main/whitelist.txt, published by the blocklist build once `UNIFI_LISTS_TOKEN` is set. A push here starts that build (`.github/workflows/rebuild.yml`) |
 | Policies | `E-00 Whitelist <zone>→External`, Allow, one per internal zone (13), placed directly above the blocklist policies E-03a/E-03b |
 
 &nbsp;
@@ -13,7 +14,7 @@ Hostnames the UniFi gateway always allows, even if [c00se/blocklist](https://git
 ## Adding a host
 
 1. Add the hostname to `whitelist.txt`, one per line. `#` comments and blank lines are ignored.
-2. To apply it now instead of within 24 h: wait about 5 minutes (GitHub's raw cache), then in UniFi go to Settings → Networks → Network Lists → `DOM-WHITELIST` → **Update Now**.
+2. To apply it now instead of within 24 h: wait about 5 minutes (GitHub's raw cache; after the move, also the blocklist build, about 5 minutes more), then in UniFi go to Settings → Networks → Network Lists → `DOM-WHITELIST` → **Update Now**.
 
 &nbsp;
 
