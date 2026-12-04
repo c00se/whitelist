@@ -365,3 +365,7 @@ px.ads.linkedin.com
 analytics.pointdrive.linkedin.com
 # Ad network on GitHub Pages IPs (185.199.108-111.153): blocked every GitHub Pages site, e.g. adblock.turtlecute.org
 watchingthat.com
+# Docker Hub layer downloads on CloudFront (2026-12-04): host p1 (10.100.230.194) reached the
+# registry but timed out on 13.35.147.x mid-pull, the day after E-03b went live
+production.cloudfront.docker.com
+d3ipk8a4rcghwr.cloudfront.net
